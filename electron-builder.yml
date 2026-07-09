@@ -1,0 +1,31 @@
+appId: com.vara.whiteboard
+productName: Vara
+copyright: Copyright © 2024 Vara
+directories:
+  output: release
+  buildResources: build
+files:
+  - electron/**/*
+  - package.json
+extraResources:
+  - from: resources
+    to: .
+    filter:
+      - "**/*"
+mac:
+  target:
+    - dmg
+  icon: build/icon.png
+  category: public.app-category.productivity
+  artifactName: Vara-${version}.${ext}
+  darkModeSupport: true
+dmg:
+  title: Vara ${version}
+  artifactName: Vara-${version}.${ext}
+  contents:
+    - x: 130
+      y: 220
+    - x: 410
+      y: 220
+      type: link
+      path: /Applications

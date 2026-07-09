@@ -1,0 +1,16 @@
+{
+  "name": "vara",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Vara - Agent-powered whiteboard with MCP server, REST API, and WebSocket sync",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac --config electron-builder.yml",
+    "build:dmg": "electron-builder --mac dmg --config electron-builder.yml"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

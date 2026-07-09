@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c7fff"/>
+      <stop offset="100%" stop-color="#2d5dd4"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="512" height="512" rx="96" ry="96" fill="url(#bg)"/>
+  <!-- V letter -->
+  <path d="M 160 130 L 256 390 L 352 130 L 310 130 L 256 310 L 202 130 Z"
+        fill="#ffffff" stroke="none"/>
+  <!-- Small whiteboard lines suggesting canvas/drawing -->
+  <line x1="160" y1="420" x2="352" y2="420" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <line x1="180" y1="445" x2="332" y2="445" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+</svg>
